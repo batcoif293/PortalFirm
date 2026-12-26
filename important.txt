@@ -1,0 +1,2 @@
+IMPORTANT!!!!!
+YOU NEED to copy your H file from my nano display example into this folder during a build - make sure your wifi details are swapped in too.
