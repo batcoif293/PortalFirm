@@ -10,7 +10,7 @@
 
 // ---- CHANGE THESE ----
 const char* WIFI_SSID = "Bond. James Bond.";   // 2.4 GHz only
-const char* WIFI_PASS = "Classic1";                    // <- your Wi-Fi password
+const char* WIFI_PASS = "password-here";       // <- your Wi-Fi password
 const char* UPDATE_USER = "admin";
 const char* UPDATE_PASS = "spin2win";
 // ----------------------
